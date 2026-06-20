@@ -1,0 +1,16 @@
+{
+  "name": "حاسبة التقسيط الذكية",
+  "short_name": "حاسبة التقسيط",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#FF6B00",
+  "description": "حاسبة تقسيط احترافية وسهلة الاستخدام",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2344/2344132.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
